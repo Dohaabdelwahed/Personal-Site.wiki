@@ -1,4 +1,4 @@
 ![cloud](cloud.PNG)
-![mountain-img](../images/mountain.PNG)
-![mountain](images/mountain.PNG)
-<img src="cloud.png"/>
+<img src="D:\Udemy courses\Web Development\CSS-My Site\cloud.png"/>
+![](.//cloud.png)
+D:\Udemy courses\Web Development\CSS-My Site\cloud.png
