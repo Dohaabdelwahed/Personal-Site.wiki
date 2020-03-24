@@ -1,4 +1,1 @@
-![cloud](cloud.PNG)
-<img src="D:\Udemy courses\Web Development\CSS-My Site\cloud.png"/>
-![](.//cloud.png)
-D:\Udemy courses\Web Development\CSS-My Site\cloud.png
+![](https://drive.google.com/file/d/1VjtRN05uyNriZHZ0XEfAh6HcAUR_WB_-/view?usp=sharing)
