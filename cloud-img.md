@@ -1,3 +1,3 @@
-![cloud](cloud.png)
-![mountain-img](../images/mountain.png)
-![mountain-img](/images/mountain.png)
+![cloud](cloud.PNG)
+![mountain-img](../images/mountain.PNG)
+![mountain](/images/mountain.PNG)
